@@ -1,0 +1,24 @@
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Datasets and medical scans
+datasets/
+data/
+uploads/
+*.dcm
+*.nii
+*.nii.gz
+*.zip
+
+# Model weights and training outputs
+runs/
+*.pt
+*.pth
+*.onnx
+
+# Secrets
+.streamlit/secrets.toml
+.env
